@@ -134,19 +134,7 @@ export async function POST(request: NextRequest) {
     const clientIP = getClientIP(request);
     const ipHash = hashIP(clientIP);
 
-    // Check rate limit
-    const rateLimitExceeded = await checkRateLimit(ipHash);
-    if (rateLimitExceeded) {
-      return NextResponse.json(
-        {
-          success: false,
-          message: "Too many requests. Please try again later.",
-        },
-        { status: 429 }
-      );
-    }
-
-    // Check for duplicate submission
+    // Check for duplicate submission first (before consuming rate limit)
     const isDuplicate = await checkDuplicateSubmission(email, message);
     if (isDuplicate) {
       return NextResponse.json(
@@ -156,6 +144,18 @@ export async function POST(request: NextRequest) {
             "This message was already submitted recently. Please wait before submitting again.",
         },
         { status: 409 }
+      );
+    }
+
+    // Check rate limit (only count non-duplicate submissions)
+    const rateLimitExceeded = await checkRateLimit(ipHash);
+    if (rateLimitExceeded) {
+      return NextResponse.json(
+        {
+          success: false,
+          message: "Too many requests. Please try again later.",
+        },
+        { status: 429 }
       );
     }
 
