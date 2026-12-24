@@ -26,9 +26,9 @@ export const projects: Project[] = [
     year: "2024",
     status: "completed",
     images: [
-      "/projects/nexusai-1.jpg",
-      "/projects/nexusai-2.jpg",
-      "/projects/nexusai-3.jpg",
+      "/nexus/nexus1.jpg",
+      "/nexus/nexus2.jpg",
+      "/nexus/nexus3.jpg",
     ],
     links: {
       live: "https://nexusai-31dk.onrender.com/",
@@ -59,8 +59,9 @@ export const projects: Project[] = [
     year: "2024",
     status: "ongoing",
     images: [
-      "/projects/help-me-buddy-1.jpg",
-      "/projects/help-me-buddy-2.jpg",
+      "/hmb/hmb1.jpg",
+      "/hmb/hmb2.jpg",
+      "/hmb/hmb3.jpg",
     ],
     links: {
       live: "https://help-me-buddy.onrender.com/",
@@ -90,8 +91,9 @@ export const projects: Project[] = [
     year: "2024",
     status: "completed",
     images: [
-      "/projects/ai-voice-assistant-1.jpg",
-      "/projects/ai-voice-assistant-2.jpg",
+      "/voice/voice3.jpg",
+      "/voice/voice1.jpg",
+      "/voice/voice2.jpg",
     ],
     links: {
       live: "https://virtual-assistant-55r7.onrender.com/",
@@ -123,7 +125,9 @@ export const projects: Project[] = [
     year: "2023",
     status: "completed",
     images: [
-      "/projects/ai-data-analyst-1.jpg",
+      "/data1.png",
+      "/data2.jpg",
+      "/data3.png",
     ],
     links: {
       github: "https://github.com/MohammedQadeer2/AI-Data-Analyst",

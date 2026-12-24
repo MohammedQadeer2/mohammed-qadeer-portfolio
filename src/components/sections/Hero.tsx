@@ -4,7 +4,7 @@ import { Section } from "../Section";
 import { Button } from "../Button";
 import { Download } from "lucide-react";
 import { motion } from "framer-motion";
-
+import Image from "next/image";
 export function Hero() {
   return (
     <Section className="pt-12 pb-12 sm:pt-16 sm:pb-14 lg:pt-24 lg:pb-20">
@@ -23,7 +23,7 @@ export function Hero() {
               <div className="text-6xl sm:text-7xl lg:text-8xl font-bold text-neutral-700">
                 MQ
               </div>
-              {/* Uncomment and use when actual profile image is available:
+              Uncomment and use when actual profile image is available:
               <Image
                 src="/profile.jpg"
                 alt="Mohammed Qadeer"
@@ -31,7 +31,7 @@ export function Hero() {
                 className="object-cover"
                 priority
               />
-              */}
+             
             </div>
           </div>
         </motion.div>

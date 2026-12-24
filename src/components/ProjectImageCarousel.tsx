@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import Image from "next/image";
 
 interface ProjectImageCarouselProps {
   images?: string[];
@@ -112,7 +113,7 @@ export function ProjectImageCarousel({
           >
             <div className="w-full h-full flex items-center justify-center bg-neutral-900">
               {/* Placeholder for actual image - replace with Next.js Image component when images are available */}
-              <div className="text-center">
+              {/* <div className="text-center">
                 <div className="text-4xl font-bold text-neutral-700 mb-2">
                   {projectTitle.substring(0, 2).toUpperCase()}
                 </div>
@@ -120,15 +121,15 @@ export function ProjectImageCarousel({
                   Screenshot {index + 1} of {imageCount}
                 </div>
                 <div className="text-xs text-neutral-700">{image}</div>
-              </div>
-              {/* Uncomment when actual images are available:
+              </div> */}
+              {/* Uncomment when actual images are available: */}
               <Image
                 src={image}
                 alt={`${projectTitle} screenshot ${index + 1}`}
                 fill
                 className="object-cover"
               />
-              */}
+             
             </div>
           </div>
         ))}

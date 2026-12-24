@@ -6,6 +6,7 @@ import { ExternalLink, Award } from "lucide-react";
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
+import Image from "next/image";
 
 function CertificateCard({
   certificate,
@@ -31,14 +32,14 @@ function CertificateCard({
           <Award className="w-16 h-16 text-accent-600 mx-auto mb-4" strokeWidth={1.5} />
           <p className="text-sm text-neutral-500">Certificate Preview</p>
         </div>
-        {/* When actual thumbnail images are available, replace with:
+        {/* When actual thumbnail images are available, replace with: */}
         <Image
           src={certificate.thumbnailPath || certificate.certificatePath}
           alt={certificate.title}
           fill
           className="object-cover"
         />
-        */}
+       
       </div>
 
       <div className="p-6">

@@ -7,6 +7,7 @@ export const certificates: Certificate[] = [
     organization: "Apna College",
     type: "Course Completion",
     certificatePath: "/certificates/certificate-sigma-80.pdf",
+    thumbnailPath: "/delta.png"
   },
   {
     id: "data-science-ml",
@@ -15,5 +16,6 @@ export const certificates: Certificate[] = [
     type: "Add-On Course Completion",
     date: "28 September – 8 October 2026",
     certificatePath: "/certificates/data science and machine learning certificate.pdf",
+    thumbnailPath: "/dsml.png"
   },
 ];
