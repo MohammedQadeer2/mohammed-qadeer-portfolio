@@ -7,20 +7,20 @@ import { motion } from "framer-motion";
 
 export function Hero() {
   return (
-    <Section className="pt-32 pb-24 lg:pt-40 lg:pb-32">
-      <div className="grid gap-12 lg:grid-cols-2 lg:gap-16 items-center">
+    <Section className="pt-20 pb-16 lg:pt-24 lg:pb-20">
+      <div className="grid gap-8 lg:grid-cols-[400px_1fr] lg:gap-12 xl:gap-16 items-center max-w-6xl mx-auto">
         {/* Profile Image */}
         <motion.div
           initial={{ opacity: 0, scale: 0.95 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.6, ease: "easeOut" }}
-          className="order-2 lg:order-1"
+          className="order-2 lg:order-1 mx-auto lg:mx-0"
         >
-          <div className="relative aspect-square max-w-md mx-auto lg:max-w-none">
+          <div className="relative w-80 h-80 lg:w-full lg:h-auto lg:aspect-square max-w-sm">
             <div className="absolute inset-0 bg-gradient-to-br from-accent-900/20 to-accent-950/20 rounded-2xl" />
             <div className="relative w-full h-full rounded-2xl border-2 border-neutral-700 bg-neutral-900 flex items-center justify-center overflow-hidden">
               {/* Initials-based fallback - replace with actual image */}
-              <div className="text-8xl lg:text-9xl font-bold text-neutral-700">
+              <div className="text-7xl lg:text-8xl font-bold text-neutral-700">
                 MQ
               </div>
               {/* Uncomment and use when actual profile image is available:
@@ -47,7 +47,7 @@ export function Hero() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.3, duration: 0.6 }}
-            className="text-sm font-medium text-accent-500 tracking-wide uppercase mb-4"
+            className="text-sm font-medium text-accent-500 tracking-wide uppercase mb-3"
           >
             Software Engineer
           </motion.p>
@@ -56,7 +56,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.4, duration: 0.6 }}
-            className="text-4xl lg:text-6xl font-semibold text-neutral-300 leading-tight mb-6"
+            className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-semibold text-neutral-300 leading-tight mb-5"
           >
             Mohammed Qadeer
           </motion.h1>
@@ -65,16 +65,16 @@ export function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.5, duration: 0.6 }}
-            className="space-y-2 mb-8"
+            className="space-y-1.5 mb-5"
           >
-            <p className="text-lg lg:text-xl text-neutral-400 leading-relaxed">
+            <p className="text-base lg:text-lg text-neutral-400 leading-relaxed">
               <span className="text-accent-500 font-medium">AI/ML Engineer</span>
             </p>
-            <p className="text-lg lg:text-xl text-neutral-400 leading-relaxed">
-              <span className="text-accent-500 font-medium">Agentic AI & LLM Applications</span>
+            <p className="text-sm lg:text-base text-neutral-500 leading-relaxed pl-4">
+              Specializing in Agentic AI & LLM Applications
             </p>
-            <p className="text-lg lg:text-xl text-neutral-400 leading-relaxed">
-              <span className="text-accent-500 font-medium">Backend-Focused Full-Stack Developer</span>
+            <p className="text-sm lg:text-base text-neutral-500 leading-relaxed">
+              Backend-Focused Full-Stack Developer
             </p>
           </motion.div>
 
@@ -82,19 +82,18 @@ export function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.6, duration: 0.6 }}
-            className="text-base lg:text-lg text-neutral-400 leading-relaxed mb-8"
+            className="text-sm lg:text-base text-neutral-400 leading-relaxed mb-6 max-w-xl"
           >
             Building production AI/ML systems with expertise in RAG pipelines,
-            conversational AI, and scalable backend infrastructure. Currently
-            pursuing B.E. in Computer Science with hands-on experience in
-            modern web technologies and AI-driven applications.
+            conversational AI, and scalable backend infrastructure. Pursuing B.E.
+            in Computer Science with hands-on experience in AI-driven applications.
           </motion.p>
 
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.7, duration: 0.6 }}
-            className="flex flex-col sm:flex-row gap-4"
+            className="flex flex-col sm:flex-row gap-3"
           >
             <Button href="#contact" variant="primary">
               Get in Touch

@@ -1,6 +1,7 @@
 "use client";
 
 import { Section } from "../Section";
+import { ProjectImageCarousel } from "../ProjectImageCarousel";
 import { projects } from "@/data/projects";
 import { ExternalLink } from "lucide-react";
 import { motion } from "framer-motion";
@@ -25,28 +26,14 @@ function ProjectCard({
       transition={{ duration: 0.6, delay: index * 0.1 }}
       className="group rounded-lg border border-neutral-700 bg-neutral-900 overflow-hidden hover:border-neutral-600 transition-colors duration-200 motion-reduce:transition-none"
     >
-      {/* Project Image Placeholder */}
-      <div className="relative aspect-video bg-gradient-to-br from-neutral-800 to-neutral-900 border-b border-neutral-700">
-        <div className="absolute inset-0 flex items-center justify-center">
-          <div className="text-center">
-            <div className="text-4xl font-bold text-neutral-700 mb-2">
-              {project.title.substring(0, 2).toUpperCase()}
-            </div>
-            <div className="text-xs text-neutral-600">
-              Project Screenshot Placeholder
-            </div>
-          </div>
-        </div>
-        {/* Replace with actual image:
-        <Image
-          src={`/projects/${project.id}.jpg`}
-          alt={project.title}
-          fill
-          className="object-cover"
+      {/* Project Image Carousel */}
+      <div className="relative">
+        <ProjectImageCarousel
+          images={project.images}
+          projectTitle={project.title}
         />
-        */}
         {project.status === "ongoing" && (
-          <div className="absolute top-4 right-4">
+          <div className="absolute top-4 right-4 z-10">
             <span className="inline-flex items-center px-3 py-1 rounded-md text-xs font-medium bg-accent-900/90 text-accent-400 border border-accent-800 backdrop-blur-sm">
               Ongoing
             </span>

@@ -4,6 +4,7 @@ import { Section } from "../Section";
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
+import { Brain, Server, Workflow } from "lucide-react";
 
 export function About() {
   const ref = useRef(null);
@@ -22,37 +23,88 @@ export function About() {
           About Me
         </h2>
 
-        <div className="space-y-6 text-base lg:text-lg text-neutral-400 leading-relaxed">
+        <div className="space-y-5 text-base text-neutral-400 leading-relaxed mb-10">
           <p>
-            I&apos;m a Computer Science student at ISL Engineering College with
-            a strong focus on AI/ML engineering and backend development. My
-            work centers on building production-ready intelligent systems,
+            I&apos;m a Computer Science student at ISL Engineering College
+            specializing in AI/ML engineering and backend development. My work
+            centers on building production-ready intelligent systems,
             particularly conversational AI, RAG pipelines, and scalable web
-            applications.
+            applications using modern frameworks and cloud technologies.
           </p>
 
           <p>
-            Through hands-on projects, I&apos;ve developed expertise in
-            LangChain, FastAPI, modern frontend frameworks, and cloud
-            deployment. I completed a web development internship at Labmentix
-            Pvt Ltd, where I contributed to building real-world applications
-            and collaborating with development teams.
+            Through hands-on projects and a web development internship at
+            Labmentix Pvt Ltd, I&apos;ve developed expertise in LangChain,
+            FastAPI, Next.js, and deployment workflows. I&apos;m actively
+            seeking opportunities in AI/ML engineering and LLM application
+            development where I can contribute to innovative projects and
+            continue growing as a software engineer.
           </p>
+        </div>
 
-          <p>
-            I&apos;m passionate about bridging cutting-edge AI research with
-            practical, maintainable software. Whether working on agentic AI
-            systems, backend infrastructure, or full-stack applications, I
-            prioritize clean architecture, thoughtful design, and engineering
-            excellence.
-          </p>
+        {/* Focus Areas */}
+        <div>
+          <h3 className="text-lg font-semibold text-neutral-300 mb-6">
+            What I Focus On
+          </h3>
+          <div className="grid gap-6 sm:grid-cols-3">
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+              transition={{ duration: 0.5, delay: 0.2 }}
+              className="flex flex-col items-start gap-3"
+            >
+              <div className="p-2.5 rounded-lg bg-accent-900/20 border border-accent-800/50">
+                <Brain className="w-5 h-5 text-accent-500" strokeWidth={2} />
+              </div>
+              <div>
+                <h4 className="text-sm font-semibold text-neutral-300 mb-1">
+                  AI Engineering
+                </h4>
+                <p className="text-sm text-neutral-500">
+                  LLMs, RAG systems and intelligent agents
+                </p>
+              </div>
+            </motion.div>
 
-          <p>
-            I&apos;m actively seeking opportunities in AI/ML engineering, LLM
-            application development, and backend-focused full-stack roles where
-            I can contribute to innovative projects and continue growing as a
-            software engineer.
-          </p>
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+              transition={{ duration: 0.5, delay: 0.3 }}
+              className="flex flex-col items-start gap-3"
+            >
+              <div className="p-2.5 rounded-lg bg-accent-900/20 border border-accent-800/50">
+                <Server className="w-5 h-5 text-accent-500" strokeWidth={2} />
+              </div>
+              <div>
+                <h4 className="text-sm font-semibold text-neutral-300 mb-1">
+                  Backend Systems
+                </h4>
+                <p className="text-sm text-neutral-500">
+                  APIs, databases and infrastructure
+                </p>
+              </div>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+              transition={{ duration: 0.5, delay: 0.4 }}
+              className="flex flex-col items-start gap-3"
+            >
+              <div className="p-2.5 rounded-lg bg-accent-900/20 border border-accent-800/50">
+                <Workflow className="w-5 h-5 text-accent-500" strokeWidth={2} />
+              </div>
+              <div>
+                <h4 className="text-sm font-semibold text-neutral-300 mb-1">
+                  AI Workflows
+                </h4>
+                <p className="text-sm text-neutral-500">
+                  Tool calling and automation
+                </p>
+              </div>
+            </motion.div>
+          </div>
         </div>
       </motion.div>
     </Section>

@@ -7,6 +7,7 @@ export interface Project {
   highlights: string[];
   year: string;
   status: "ongoing" | "completed";
+  images?: string[]; // Array of image paths for carousel
   links?: {
     live?: string;
     github?: string;

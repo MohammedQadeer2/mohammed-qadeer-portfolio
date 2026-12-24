@@ -155,7 +155,7 @@ export function Contact() {
                 </h3>
                 <div className="space-y-4">
                   <a
-                    href="mailto:contact@mohammedqadeer.com"
+                    href="mailto:mr0060195@gmail.com"
                     className="flex items-center gap-3 text-neutral-400 hover:text-accent-500 transition-colors duration-150 group"
                   >
                     <Mail
@@ -166,7 +166,7 @@ export function Contact() {
                   </a>
 
                   <a
-                    href="https://linkedin.com/in/mohammed-qadeer"
+                    href="https://linkedin.com/in/mohammed-qadeer-80a877253"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center gap-3 text-neutral-400 hover:text-accent-500 transition-colors duration-150 group"

@@ -3,7 +3,8 @@
 import { Container } from "./Container";
 
 export function Footer() {
-  const currentYear = 2024;
+  // Simple client-side year calculation
+  const currentYear = typeof window !== "undefined" ? new Date().getFullYear() : 2024;
 
   return (
     <footer className="border-t border-neutral-700 bg-neutral-900">
@@ -17,7 +18,7 @@ export function Footer() {
 
           <div className="flex items-center gap-6">
             <a
-              href="mailto:contact@mohammedqadeer.com"
+              href="mailto:mr0060195@gmail.com"
               className="text-neutral-400 hover:text-accent-500 transition-colors duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-600"
               aria-label="Email"
             >
@@ -34,7 +35,7 @@ export function Footer() {
               </svg>
             </a>
             <a
-              href="https://linkedin.com/in/mohammed-qadeer"
+              href="https://linkedin.com/in/mohammed-qadeer-80a877253"
               target="_blank"
               rel="noopener noreferrer"
               className="text-neutral-400 hover:text-accent-500 transition-colors duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-600"
@@ -54,7 +55,7 @@ export function Footer() {
               </svg>
             </a>
             <a
-              href="https://github.com/mohammedqadeer"
+              href="https://github.com/MohammedQadeer2"
               target="_blank"
               rel="noopener noreferrer"
               className="text-neutral-400 hover:text-accent-500 transition-colors duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-600"
