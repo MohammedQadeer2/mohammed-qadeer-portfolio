@@ -21,18 +21,56 @@ export function Contact() {
   const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">(
     "idle"
   );
+  const [errorMessage, setErrorMessage] = useState<string>("");
+  const [fieldErrors, setFieldErrors] = useState<Record<string, string>>({});
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setStatus("submitting");
+    setErrorMessage("");
+    setFieldErrors({});
 
-    // Note: Form submission backend not implemented yet
-    // This will be connected to an API route in a future milestone
-    setTimeout(() => {
-      setStatus("success");
-      setFormData({ name: "", email: "", message: "" });
-      setTimeout(() => setStatus("idle"), 3000);
-    }, 1000);
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          name: formData.name,
+          email: formData.email,
+          message: formData.message,
+          website: "", // Honeypot field
+        }),
+      });
+
+      const data = await response.json();
+
+      if (response.ok) {
+        setStatus("success");
+        setFormData({ name: "", email: "", message: "" });
+        setTimeout(() => setStatus("idle"), 5000);
+      } else {
+        setStatus("error");
+
+        // Handle validation errors
+        if (data.errors && Array.isArray(data.errors)) {
+          const errors: Record<string, string> = {};
+          data.errors.forEach((err: { field: string; message: string }) => {
+            errors[err.field] = err.message;
+          });
+          setFieldErrors(errors);
+          setErrorMessage("Please correct the errors below.");
+        } else {
+          // Handle general errors (rate limit, duplicate, server error)
+          setErrorMessage(data.message || "An error occurred. Please try again.");
+        }
+      }
+    } catch (error) {
+      console.error("Form submission error:", error);
+      setStatus("error");
+      setErrorMessage("Network error. Please check your connection and try again.");
+    }
   };
 
   const handleChange = (
@@ -80,9 +118,17 @@ export function Contact() {
                   value={formData.name}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 rounded-md bg-neutral-900 border border-neutral-700 text-neutral-300 placeholder:text-neutral-500 focus:outline-none focus:ring-2 focus:ring-accent-600 focus:border-transparent transition-colors duration-150"
+                  disabled={status === "submitting"}
+                  className={`w-full px-4 py-3 rounded-md bg-neutral-900 border text-neutral-300 placeholder:text-neutral-500 focus:outline-none focus:ring-2 focus:ring-accent-600 focus:border-transparent transition-colors duration-150 ${
+                    fieldErrors.name
+                      ? "border-red-500"
+                      : "border-neutral-700"
+                  } ${status === "submitting" ? "opacity-50 cursor-not-allowed" : ""}`}
                   placeholder="Your name"
                 />
+                {fieldErrors.name && (
+                  <p className="mt-1 text-sm text-red-400">{fieldErrors.name}</p>
+                )}
               </div>
 
               <div>
@@ -99,9 +145,17 @@ export function Contact() {
                   value={formData.email}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 rounded-md bg-neutral-900 border border-neutral-700 text-neutral-300 placeholder:text-neutral-500 focus:outline-none focus:ring-2 focus:ring-accent-600 focus:border-transparent transition-colors duration-150"
+                  disabled={status === "submitting"}
+                  className={`w-full px-4 py-3 rounded-md bg-neutral-900 border text-neutral-300 placeholder:text-neutral-500 focus:outline-none focus:ring-2 focus:ring-accent-600 focus:border-transparent transition-colors duration-150 ${
+                    fieldErrors.email
+                      ? "border-red-500"
+                      : "border-neutral-700"
+                  } ${status === "submitting" ? "opacity-50 cursor-not-allowed" : ""}`}
                   placeholder="your.email@example.com"
                 />
+                {fieldErrors.email && (
+                  <p className="mt-1 text-sm text-red-400">{fieldErrors.email}</p>
+                )}
               </div>
 
               <div>
@@ -118,9 +172,17 @@ export function Contact() {
                   onChange={handleChange}
                   required
                   rows={6}
-                  className="w-full px-4 py-3 rounded-md bg-neutral-900 border border-neutral-700 text-neutral-300 placeholder:text-neutral-500 focus:outline-none focus:ring-2 focus:ring-accent-600 focus:border-transparent transition-colors duration-150 resize-none"
+                  disabled={status === "submitting"}
+                  className={`w-full px-4 py-3 rounded-md bg-neutral-900 border text-neutral-300 placeholder:text-neutral-500 focus:outline-none focus:ring-2 focus:ring-accent-600 focus:border-transparent transition-colors duration-150 resize-none ${
+                    fieldErrors.message
+                      ? "border-red-500"
+                      : "border-neutral-700"
+                  } ${status === "submitting" ? "opacity-50 cursor-not-allowed" : ""}`}
                   placeholder="Your message..."
                 />
+                {fieldErrors.message && (
+                  <p className="mt-1 text-sm text-red-400">{fieldErrors.message}</p>
+                )}
               </div>
 
               <div>
@@ -132,16 +194,15 @@ export function Contact() {
                 >
                   {status === "submitting" ? "Sending..." : "Send Message"}
                 </Button>
+
                 {status === "success" && (
                   <p className="mt-4 text-sm text-accent-500">
-                    Message sent successfully! (Note: Backend not yet
-                    implemented)
+                    Message sent successfully! I&apos;ll get back to you soon.
                   </p>
                 )}
-                {status === "error" && (
-                  <p className="mt-4 text-sm text-red-400">
-                    Something went wrong. Please try again.
-                  </p>
+
+                {status === "error" && errorMessage && (
+                  <p className="mt-4 text-sm text-red-400">{errorMessage}</p>
                 )}
               </div>
             </form>
