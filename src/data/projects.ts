@@ -25,6 +25,10 @@ export const projects: Project[] = [
     ],
     year: "2024",
     status: "completed",
+    links: {
+      live: "https://nexusai-31dk.onrender.com/",
+      github: "https://github.com/MohammedQadeer2/NexusAI",
+    },
   },
   {
     id: "help-me-buddy",
@@ -49,6 +53,10 @@ export const projects: Project[] = [
     ],
     year: "2024",
     status: "ongoing",
+    links: {
+      live: "https://help-me-buddy.onrender.com/",
+      github: "https://github.com/MohammedQadeer2/Help-Me-Buddy",
+    },
   },
   {
     id: "ai-voice-assistant",
@@ -72,6 +80,10 @@ export const projects: Project[] = [
     ],
     year: "2024",
     status: "completed",
+    links: {
+      live: "https://virtual-assistant-55r7.onrender.com/",
+      github: "https://github.com/MohammedQadeer2/AI-Voice-Assistant",
+    },
   },
   {
     id: "ai-data-analyst",
@@ -97,5 +109,8 @@ export const projects: Project[] = [
     ],
     year: "2023",
     status: "completed",
+    links: {
+      github: "https://github.com/MohammedQadeer2/AI-Data-Analyst",
+    },
   },
 ];

@@ -121,8 +121,8 @@ export function Experience() {
             Experience & Education
           </h2>
           <p className="text-lg text-neutral-400 max-w-3xl">
-            Professional background and academic foundation in AI/ML engineering
-            and software development.
+            Professional background and academic foundation in software
+            engineering and computer science.
           </p>
         </div>
 
@@ -138,12 +138,6 @@ export function Experience() {
               {experience.map((item, index) => (
                 <ExperienceItem key={item.id} item={item} index={index} />
               ))}
-            </div>
-            <div className="pl-8 border-l-2 border-neutral-700">
-              <p className="text-sm text-neutral-500 italic">
-                Note: Professional experience details to be updated with actual
-                employment history.
-              </p>
             </div>
           </div>
 
@@ -161,12 +155,6 @@ export function Experience() {
               {education.map((item, index) => (
                 <EducationItem key={item.id} item={item} index={index} />
               ))}
-            </div>
-            <div className="pl-8 border-l-2 border-neutral-700">
-              <p className="text-sm text-neutral-500 italic">
-                Note: Education details to be updated with actual academic
-                credentials.
-              </p>
             </div>
           </div>
         </div>

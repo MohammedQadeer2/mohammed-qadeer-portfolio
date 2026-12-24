@@ -1,14 +1,9 @@
 "use client";
 
 import { Container } from "./Container";
-import { useState, useEffect } from "react";
 
 export function Footer() {
-  const [currentYear, setCurrentYear] = useState(2024);
-
-  useEffect(() => {
-    setCurrentYear(new Date().getFullYear());
-  }, []);
+  const currentYear = 2024;
 
   return (
     <footer className="border-t border-neutral-700 bg-neutral-900">

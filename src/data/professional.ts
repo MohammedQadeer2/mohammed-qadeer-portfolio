@@ -1,36 +1,35 @@
 import { Experience, Education, Skill } from "@/types";
 
 export const experience: Experience[] = [
-  // Note: Placeholder structure. Replace with actual professional experience.
   {
     id: "exp-1",
-    role: "AI/ML Engineer",
-    company: "[Company Name]",
-    period: "[Start Date] - Present",
+    role: "Web Development Intern",
+    company: "Labmentix Pvt Ltd",
+    period: "April 2026 – June 2026",
+    location: "Remote",
     description: [
-      "Develop and deploy production AI/ML systems and backend infrastructure",
-      "Design and implement scalable APIs and data pipelines",
-      "Collaborate with cross-functional teams on AI-powered features",
+      "Developed and maintained web applications using modern frameworks and technologies",
+      "Collaborated with the development team on feature implementation and bug fixes",
+      "Participated in code reviews and contributed to improving development practices",
     ],
-    technologies: [
-      "Python",
-      "FastAPI",
-      "LangChain",
-      "PostgreSQL",
-      "Docker",
-      "AWS",
-    ],
+    technologies: ["React", "JavaScript", "HTML/CSS", "Git"],
   },
 ];
 
 export const education: Education[] = [
-  // Note: Placeholder structure. Replace with actual education details.
   {
     id: "edu-1",
-    degree: "Bachelor of Science in Computer Science",
-    institution: "[University Name]",
-    period: "[Start Year] - [End Year]",
-    focus: "Artificial Intelligence and Software Engineering",
+    degree: "B.E. — Computer Science and Engineering",
+    institution: "ISL Engineering College, Hyderabad",
+    period: "2024–2028",
+    focus: "CGPA: 8.5",
+  },
+  {
+    id: "edu-2",
+    degree: "Intermediate",
+    institution: "Gowtham Junior College, Hyderabad",
+    period: "2022–2024",
+    focus: "91%",
   },
 ];
 

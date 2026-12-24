@@ -22,34 +22,35 @@ export function About() {
           About Me
         </h2>
 
-        <div className="prose prose-lg prose-invert max-w-none">
-          <p className="text-lg text-neutral-400 leading-relaxed mb-6">
-            I&apos;m an AI/ML Engineer and Full-Stack Developer focused on building
-            intelligent systems that deliver real value. My work centers on
-            production AI systems, particularly Retrieval-Augmented Generation
-            (RAG) pipelines, conversational AI, and scalable backend
-            infrastructure.
+        <div className="space-y-6 text-base lg:text-lg text-neutral-400 leading-relaxed">
+          <p>
+            I&apos;m a Computer Science student at ISL Engineering College with
+            a strong focus on AI/ML engineering and backend development. My
+            work centers on building production-ready intelligent systems,
+            particularly conversational AI, RAG pipelines, and scalable web
+            applications.
           </p>
 
-          <p className="text-lg text-neutral-400 leading-relaxed mb-6">
-            With a strong foundation in both machine learning and software
-            engineering, I bridge the gap between cutting-edge AI research and
-            practical, maintainable production systems. I specialize in
-            designing and implementing end-to-end solutions—from data pipelines
-            and model integration to RESTful APIs and responsive user
-            interfaces.
+          <p>
+            Through hands-on projects, I&apos;ve developed expertise in
+            LangChain, FastAPI, modern frontend frameworks, and cloud
+            deployment. I completed a web development internship at Labmentix
+            Pvt Ltd, where I contributed to building real-world applications
+            and collaborating with development teams.
           </p>
 
-          <p className="text-lg text-neutral-400 leading-relaxed mb-6">
-            I value clean architecture, thoughtful API design, and code that is
-            both performant and maintainable. Whether working with Python and
-            FastAPI on the backend, or TypeScript and React on the frontend, I
-            prioritize engineering excellence and attention to detail.
+          <p>
+            I&apos;m passionate about bridging cutting-edge AI research with
+            practical, maintainable software. Whether working on agentic AI
+            systems, backend infrastructure, or full-stack applications, I
+            prioritize clean architecture, thoughtful design, and engineering
+            excellence.
           </p>
 
-          <p className="text-lg text-neutral-400 leading-relaxed">
-            When I&apos;m not coding, I&apos;m exploring the latest developments in AI/ML,
-            contributing to open source, and continuously refining my craft as a
+          <p>
+            I&apos;m actively seeking opportunities in AI/ML engineering, LLM
+            application development, and backend-focused full-stack roles where
+            I can contribute to innovative projects and continue growing as a
             software engineer.
           </p>
         </div>
