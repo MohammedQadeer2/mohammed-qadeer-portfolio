@@ -33,7 +33,7 @@ function ProjectCard({
           projectTitle={project.title}
         />
         {project.status === "ongoing" && (
-          <div className="absolute top-4 right-4 z-10">
+          <div className="absolute top-4 left-4 z-10">
             <span className="inline-flex items-center px-3 py-1 rounded-md text-xs font-medium bg-accent-900/90 text-accent-400 border border-accent-800 backdrop-blur-sm">
               Ongoing
             </span>

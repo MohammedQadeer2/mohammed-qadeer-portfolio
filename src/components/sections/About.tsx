@@ -24,7 +24,7 @@ export function About() {
         </h2>
 
         <div className="space-y-5 text-base text-neutral-400 leading-relaxed mb-10">
-          <p>
+          <p className="leading-loose">
             I&apos;m a Computer Science student at ISL Engineering College
             specializing in AI/ML engineering and backend development. My work
             centers on building production-ready intelligent systems,
@@ -32,7 +32,7 @@ export function About() {
             applications using modern frameworks and cloud technologies.
           </p>
 
-          <p>
+          <p className="leading-loose">
             Through hands-on projects and a web development internship at
             Labmentix Pvt Ltd, I&apos;ve developed expertise in LangChain,
             FastAPI, Next.js, and deployment workflows. I&apos;m actively
@@ -52,9 +52,9 @@ export function About() {
               initial={{ opacity: 0, y: 20 }}
               animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
               transition={{ duration: 0.5, delay: 0.2 }}
-              className="flex flex-col items-start gap-3"
+              className="flex items-start gap-3"
             >
-              <div className="p-2.5 rounded-lg bg-accent-900/20 border border-accent-800/50">
+              <div className="p-2.5 rounded-lg bg-accent-900/20 border border-accent-800/50 flex-shrink-0">
                 <Brain className="w-5 h-5 text-accent-500" strokeWidth={2} />
               </div>
               <div>
@@ -71,9 +71,9 @@ export function About() {
               initial={{ opacity: 0, y: 20 }}
               animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
               transition={{ duration: 0.5, delay: 0.3 }}
-              className="flex flex-col items-start gap-3"
+              className="flex items-start gap-3"
             >
-              <div className="p-2.5 rounded-lg bg-accent-900/20 border border-accent-800/50">
+              <div className="p-2.5 rounded-lg bg-accent-900/20 border border-accent-800/50 flex-shrink-0">
                 <Server className="w-5 h-5 text-accent-500" strokeWidth={2} />
               </div>
               <div>
@@ -90,9 +90,9 @@ export function About() {
               initial={{ opacity: 0, y: 20 }}
               animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
               transition={{ duration: 0.5, delay: 0.4 }}
-              className="flex flex-col items-start gap-3"
+              className="flex items-start gap-3"
             >
-              <div className="p-2.5 rounded-lg bg-accent-900/20 border border-accent-800/50">
+              <div className="p-2.5 rounded-lg bg-accent-900/20 border border-accent-800/50 flex-shrink-0">
                 <Workflow className="w-5 h-5 text-accent-500" strokeWidth={2} />
               </div>
               <div>

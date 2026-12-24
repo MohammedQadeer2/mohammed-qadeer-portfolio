@@ -7,20 +7,20 @@ import { motion } from "framer-motion";
 
 export function Hero() {
   return (
-    <Section className="pt-20 pb-16 lg:pt-24 lg:pb-20">
-      <div className="grid gap-8 lg:grid-cols-[400px_1fr] lg:gap-12 xl:gap-16 items-center max-w-6xl mx-auto">
+    <Section className="pt-12 pb-12 sm:pt-16 sm:pb-14 lg:pt-24 lg:pb-20">
+      <div className="flex flex-col lg:grid lg:grid-cols-[400px_1fr] gap-6 sm:gap-8 lg:gap-12 xl:gap-16 items-center max-w-6xl mx-auto">
         {/* Profile Image */}
         <motion.div
           initial={{ opacity: 0, scale: 0.95 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.6, ease: "easeOut" }}
-          className="order-2 lg:order-1 mx-auto lg:mx-0"
+          className="order-1 lg:order-1 w-full max-w-[280px] sm:max-w-xs lg:max-w-none mx-auto lg:mx-0"
         >
-          <div className="relative w-80 h-80 lg:w-full lg:h-auto lg:aspect-square max-w-sm">
+          <div className="relative w-full aspect-square">
             <div className="absolute inset-0 bg-gradient-to-br from-accent-900/20 to-accent-950/20 rounded-2xl" />
             <div className="relative w-full h-full rounded-2xl border-2 border-neutral-700 bg-neutral-900 flex items-center justify-center overflow-hidden">
               {/* Initials-based fallback - replace with actual image */}
-              <div className="text-7xl lg:text-8xl font-bold text-neutral-700">
+              <div className="text-6xl sm:text-7xl lg:text-8xl font-bold text-neutral-700">
                 MQ
               </div>
               {/* Uncomment and use when actual profile image is available:
@@ -41,7 +41,7 @@ export function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, ease: "easeOut", delay: 0.2 }}
-          className="order-1 lg:order-2"
+          className="order-2 lg:order-2 w-full text-center lg:text-left"
         >
           <motion.p
             initial={{ opacity: 0 }}
@@ -56,7 +56,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.4, duration: 0.6 }}
-            className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-semibold text-neutral-300 leading-tight mb-5"
+            className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-semibold text-neutral-300 leading-tight mb-4"
           >
             Mohammed Qadeer
           </motion.h1>
@@ -67,13 +67,13 @@ export function Hero() {
             transition={{ delay: 0.5, duration: 0.6 }}
             className="space-y-1.5 mb-5"
           >
-            <p className="text-base lg:text-lg text-neutral-400 leading-relaxed">
+            <p className="text-base sm:text-lg text-neutral-400 leading-relaxed">
               <span className="text-accent-500 font-medium">AI/ML Engineer</span>
             </p>
-            <p className="text-sm lg:text-base text-neutral-500 leading-relaxed pl-4">
+            <p className="text-sm sm:text-base text-neutral-500 leading-relaxed lg:pl-4">
               Specializing in Agentic AI & LLM Applications
             </p>
-            <p className="text-sm lg:text-base text-neutral-500 leading-relaxed">
+            <p className="text-sm sm:text-base text-neutral-500 leading-relaxed">
               Backend-Focused Full-Stack Developer
             </p>
           </motion.div>
@@ -82,7 +82,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.6, duration: 0.6 }}
-            className="text-sm lg:text-base text-neutral-400 leading-relaxed mb-6 max-w-xl"
+            className="text-sm sm:text-base text-neutral-400 leading-relaxed mb-6 max-w-xl mx-auto lg:mx-0"
           >
             Building production AI/ML systems with expertise in RAG pipelines,
             conversational AI, and scalable backend infrastructure. Pursuing B.E.
@@ -93,7 +93,7 @@ export function Hero() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.7, duration: 0.6 }}
-            className="flex flex-col sm:flex-row gap-3"
+            className="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start"
           >
             <Button href="#contact" variant="primary">
               Get in Touch
