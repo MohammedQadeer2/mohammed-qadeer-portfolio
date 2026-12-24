@@ -125,11 +125,14 @@ export function Projects() {
       >
         <div className="mb-16">
           <h2 className="text-4xl lg:text-5xl font-semibold text-neutral-300 mb-4">
-            Selected Projects
+            Featured Projects
           </h2>
-          <p className="text-lg text-neutral-400 max-w-3xl">
-            AI/ML systems, full-stack applications, and intelligent solutions
-            built with modern technologies and engineering best practices.
+          <p className="text-lg text-neutral-400 mb-3">
+            Building AI-powered applications and scalable full-stack systems.
+          </p>
+          <p className="text-base text-neutral-500 max-w-3xl">
+            A selection of projects demonstrating my work in Agentic AI, RAG pipelines, 
+            LLM integrations, backend engineering, and full-stack development.
           </p>
         </div>
 

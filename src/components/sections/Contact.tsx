@@ -223,11 +223,11 @@ export function Contact() {
                       className="w-5 h-5 flex-shrink-0"
                       strokeWidth={2}
                     />
-                    <span className="text-sm">contact@mohammedqadeer.com</span>
+                    <span className="text-sm">mr0060195@gmail.com</span>
                   </a>
 
                   <a
-                    href="https://linkedin.com/in/mohammed-qadeer-80a877253"
+                    href="https://www.linkedin.com/in/mohammed-qadeer-486385373/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center gap-3 text-neutral-400 hover:text-accent-500 transition-colors duration-150 group"

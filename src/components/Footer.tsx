@@ -35,7 +35,7 @@ export function Footer() {
               </svg>
             </a>
             <a
-              href="https://linkedin.com/in/mohammed-qadeer-80a877253"
+              href="https://www.linkedin.com/in/mohammed-qadeer-486385373/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-neutral-400 hover:text-accent-500 transition-colors duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-600"
