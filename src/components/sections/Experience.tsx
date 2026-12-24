@@ -50,7 +50,7 @@ function ExperienceItem({
       </ul>
 
       {item.technologies && item.technologies.length > 0 && (
-        <div className="flex flex-wrap gap-2">
+        <div className="flex flex-wrap gap-2 mb-4">
           {item.technologies.map((tech) => (
             <span
               key={tech}
@@ -59,6 +59,29 @@ function ExperienceItem({
               {tech}
             </span>
           ))}
+        </div>
+      )}
+
+      {item.certificatePath && (
+        <div className="mt-4">
+          <a
+            href={item.certificatePath}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 text-sm font-medium text-neutral-400 hover:text-accent-500 transition-colors duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-600"
+          >
+            <svg
+              className="w-4 h-4"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path d="M9 12h6m-6 4h6m2 5H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5.586a1 1 0 0 1 .707.293l5.414 5.414a1 1 0 0 1 .293.707V19a2 2 0 0 1-2 2z" />
+            </svg>
+            <span>View Internship Certificate</span>
+          </a>
         </div>
       )}
     </motion.div>

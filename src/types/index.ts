@@ -23,6 +23,7 @@ export interface Experience {
   location?: string;
   description: string[];
   technologies?: string[];
+  certificatePath?: string;
 }
 
 export interface Education {
@@ -43,4 +44,14 @@ export interface ContactFormData {
   name: string;
   email: string;
   message: string;
+}
+
+export interface Certificate {
+  id: string;
+  title: string;
+  organization: string;
+  type: string;
+  date?: string;
+  certificatePath: string;
+  thumbnailPath?: string;
 }

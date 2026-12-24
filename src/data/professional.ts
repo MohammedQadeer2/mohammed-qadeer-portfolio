@@ -13,6 +13,7 @@ export const experience: Experience[] = [
       "Participated in code reviews and contributed to improving development practices",
     ],
     technologies: ["React", "JavaScript", "HTML/CSS", "Git"],
+    certificatePath: "/certificates/Mohammed_Qadeer_mr0060195_96bae1_Certificate (1).pdf",
   },
 ];
 
