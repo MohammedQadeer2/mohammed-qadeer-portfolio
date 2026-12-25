@@ -92,7 +92,7 @@ export const projects: Project[] = [
     status: "completed",
     images: [
       "/voice/voice3.jpg",
-      "/voice/voice1.jpg",
+      "/voice/Voice1.jpg",
       "/voice/voice2.jpg",
     ],
     links: {
